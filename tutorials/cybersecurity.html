@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cybersecurity Basics — TechVerse</title>
+         <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+<!-- Page-specific CSS (only for totorial index page) -->
+<link rel="stylesheet" href="../css/tutorials.css">
+ <!-- Theme color -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#41688d">
+</head>
+<body class="theme-dark">
+    <!-- header / navbar (same as other pages) -->
+   <!-- NAVBAR -->
+  <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+   <!-- WHAT YOU’LL LEARN -->
+  <section class="mt-5 glass p-4 container">
+    <h3 class="mb-3">What You’ll Learn</h3>
+    <ul class="text-secondary">
+      <li>What cybersecurity means and why it matters.</li>
+      <li>How to browse and use the web safely.</li>
+      <li>How to create strong passwords and protect accounts.</li>
+      <li>Basic web security practices for developers.</li>
+    </ul>
+  </section>
+ <!-- MAIN CONTENT -->
+  <main class="container my-5">
+    <h1 class="fw-bold mb-3">Cybersecurity — Stay Safe Online</h1>
+    <p class="text-secondary mb-4">
+      Cybersecurity means protecting computers, websites, and users from attacks and data loss.  
+      Even simple steps can make a big difference in keeping your online life secure.
+    </p>
+
+    <!-- 1. What it means -->
+    <section class="mt-4">
+      <h3>1. What Is Cybersecurity?</h3>
+      <p class="text-secondary">
+        It’s the practice of protecting your devices, data, and websites from threats like hackers, viruses, and scams.  
+        Think of it as locking your digital doors and windows.
+      </p>
+    </section>
+
+    <!-- 2. Safe web habits -->
+    <section class="mt-4">
+      <h3>2. Safe Habits on the Web</h3>
+      <ul class="text-secondary">
+        <li>Don’t click suspicious links or attachments in unknown emails.</li>
+        <li>Keep your browser and software updated.</li>
+        <li>Use secure websites — look for <code>https://</code> in the address bar.</li>
+        <li>Be careful when using public Wi-Fi; avoid logging into important accounts.</li>
+      </ul>
+      <div class="alert alert-success small mt-3">
+        <strong>Tip:</strong> If something online looks too good to be true, it probably is. Always double-check!
+      </div>
+    </section>
+
+    <!-- 3. Passwords -->
+    <section class="mt-4">
+      <h3>3. Strong Passwords</h3>
+      <p class="text-secondary">
+        Use long, unique passwords that mix letters, numbers, and symbols.  
+        Avoid using the same password for every account.
+      </p>
+<pre class="bg-dark text-white p-3 rounded"><code>Good:  M@laysia2025!Cyber
+Bad:   password123
+</code></pre>
+      <p class="text-secondary small">Use a password manager if you find it hard to remember them all.</p>
+    </section>
+
+    <!-- 4. For developers -->
+    <section class="mt-4">
+      <h3>4. Security for Web Developers</h3>
+      <p class="text-secondary">If you build websites, always protect users and data:</p>
+      <ul class="text-secondary">
+        <li>Use <strong>HTTPS</strong> to encrypt data between browser and server.</li>
+        <li>Validate all user input to prevent <strong>XSS</strong> and <strong>SQL injection</strong>.</li>
+        <li>Hide API keys and credentials — never store them directly in code.</li>
+        <li>Keep your frameworks and libraries updated.</li>
+      </ul>
+    </section>
+
+    <!-- 5. Try It Yourself -->
+    <section class="mt-4">
+      <h3>5. Try It Yourself</h3>
+      <p class="text-secondary">
+        Test your browser safety: open <a href="https://haveibeenpwned.com" target="_blank">haveibeenpwned.com</a>  
+        to see if your email was ever in a data breach — a good reminder to stay alert!
+      </p>
+      <div class="alert alert-success small mt-3">
+        <strong>Tip:</strong> Cybersecurity isn’t about fear — it’s about awareness and small habits every day.
+      </div>
+    </section>
+  </main>
+    <!-- Footer -->
+       <footer class="text-center py-4 border-top">
+  <small>© 2025 TechVerse — Learn by doing.</small>
+       </footer>
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

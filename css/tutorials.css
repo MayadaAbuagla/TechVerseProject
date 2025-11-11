@@ -1,0 +1,56 @@
+/* Makes each card flexible and uniform */
+.tutorials {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+/* Unified image style for all tutorial cards */
+.tutorial-img {
+  width: 100%;
+  max-width: 200px;              /* slightly larger for better clarity */
+  height: auto;                  /* keeps original ratio */
+  aspect-ratio: 1 / 1;           /* makes images square if possible */
+  object-fit: contain;           /* shows the full image (no cropping) */
+  border-radius: 12px;           /* matches your glass corner radius */
+  margin: 0 auto 1rem;           /* centers the image */
+  background-color: rgba(255,255,255,0.02); /* subtle frame background */
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+  padding: 10px;                 /* adds breathing space around logo images */
+}
+/* Only for text inside tutorial cards */
+.tutorials p {
+  color: whitesmoke !important;
+}
+/* Keeps all glass cards the same height and aligns buttons */
+.glass {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+ /*make each column a flex container so the .glass card can stretch to full height */
+.row.g-4 > [class*="col-"] {
+  display: flex;
+}
+
+/* make glass card fill the column height (I already have .glass { height:100% } but ensure this too) */
+.row.g-4 > [class*="col-"] .glass {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+body {
+  background-color: #0b1220;
+  color: #e6eef3;
+  font-family: 'Poppins', sans-serif;
+}
+
+.text-secondary {
+  color: #77ad8b !important;
+}
+.row { flex-wrap: wrap; }     /* OK — allows columns to move to new rows */
+

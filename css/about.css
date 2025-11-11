@@ -1,0 +1,141 @@
+
+/* Make all text inside this page bright and readable */
+body.theme-dark,
+body.theme-dark p,
+body.theme-dark h1,
+body.theme-dark h2,
+body.theme-dark h3,
+body.theme-dark h4,
+body.theme-dark h5,
+body.theme-dark h6,
+body.theme-dark footer {
+  color: rgba(255, 255, 255, 0.822) !important; /* pure white for maximum contrast */
+}
+
+/* Slightly softer white for muted/descriptive text */
+.text-muted,
+.hero-sub,
+.team-member p,
+footer small {
+  color: #e6e6e6 !important; /* soft light gray for paragraphs */
+}
+
+/* Make section titles and accents more lively */
+h1, h2, h3, h4, h5, h6 {
+  color: #ffffff; /* bright titles */
+}
+
+.accent {
+  color: #3bd1a4; /* green accent from your theme */
+}
+
+/* Ensure glass panels don’t dim the text */
+.glass {
+  color: #ffffff;
+}
+
+/* Footer brightness and separation */
+footer {
+  color: #f4f4f4;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Fix for navbar links (ensures visibility on dark header) */
+.nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link:hover {
+  color: #3bd1a4 !important; /* accent hover effect */
+}
+
+/* PHOTO BOX (WORKS PERFECTLY IN SAFARI) */
+.team-photo {
+  width: 100%;
+  padding-top: 100%;             /* makes a perfect responsive square */
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #0f2a45;     /* your theme color behind the photo */
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: contain;      /* ensures full image shows without cropping */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+/* HOVER EFFECT */
+.team-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 25px rgba(31, 180, 106, 0.4);
+}
+/* Make each column use full height */
+.row > [class*='col-'] {
+  display: flex;
+}
+/* team-member fill its column and stretch evenly */
+.team-member {
+ display: flex;
+  flex-direction: column;
+  justify-content: space-between;  /* spreads content evenly vertically */
+  flex: 1;
+}
+/* TITLE + ROLE */ /* TEXT STYLES */
+.team-member h5 {
+  color: #fff;
+  font-weight: 700;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+}
+.team-member .role {
+  color: #31b46a;
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+
+/* BIOGRAPHY BOX */  
+/* .bio flexible and equal height across team members */
+.bio {
+  flex-grow: 1;    /* fills remaining space */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;  /* keeps spacing balanced inside */
+  min-height: 230px;            /* optional fixed minimum height for stability */
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 0.8rem;
+  color: #d0d7e0;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: left;
+  transition: background 0.3s ease;
+ 
+}
+
+.bio p {
+  margin: 0.4rem 0;
+}
+
+.bio strong {
+  color: #31b46a;
+  font-weight: 600;
+}
+
+/* Hover glow */
+.team-member:hover .bio {
+  background: rgba(49, 180, 106, 0.08);
+}
+/* RESPONSIVE */
+@media (max-width: 576px) {
+  .team-member {
+    max-width: 160px; /* smaller cards on phones */
+  }
+  .bio {
+    font-size: 0.8rem;
+  }
+}

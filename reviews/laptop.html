@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TechVerse Reviews</title>
+         <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+<link rel="stylesheet" href="../css/news.css">
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+
+
+</head>
+<body class="theme-dark d-flex flex-column min-vh-100">
+    <!-- header / navbar (same as other pages) -->
+   <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+ 
+   <!-- MAIN CONTENT -->
+  <main class="flex-grow-1 container py-5 mt-5">
+    <section class="text-center mb-5">
+      <h1 class="hero-title">Laptop <span class="accent">Reviews</span></h1>
+      <p class="hero-sub mx-auto">
+        Performance, portability, and design — compare the latest laptops built for creators, gamers, and students.
+      </p>
+    </section>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Laptop 1 -->
+      <div class="col-md-4">
+        <div class="glass p-3 h-100 text-center">
+          <img src="../imeges/m3laptop.avif" alt="MacBook Air M3" class="mb-2 rounded">
+          <h6>MacBook Air M3</h6>
+          <p class="text-muted small">
+            Sleek, silent, and powerful. Great battery life and smooth performance for students and professionals.
+          </p>
+        </div>
+      </div>
+
+      <!-- Laptop 2 -->
+      <div class="col-md-4">
+        <div class="glass p-3 h-100 text-center">
+          <img src="../imeges/dell.avif" alt="Dell XPS 13" class="mb-2 rounded">
+          <h6>Dell XPS 13</h6>
+          <p class="text-muted small">
+            Compact yet premium, with a stunning display and solid performance — ideal for creative work on the go.
+          </p>
+        </div>
+      </div>
+
+      <!-- Laptop 3 -->
+      <div class="col-md-4">
+        <div class="glass p-3 h-100 text-center">
+          <img src="../imeges/Asus.jpeg" alt="ASUS ROG Zephyrus G14" class="mb-2 rounded">
+          <h6>ASUS ROG Zephyrus G14</h6>
+          <p class="text-muted small">
+            A portable gaming beast — strong graphics, cool design, and long-lasting battery for gaming anywhere.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tip Section -->
+    <div class="alert alert-success small text-center mt-5 mx-auto" style="max-width: 700px;">
+      <strong>Tip:</strong> When choosing a laptop, balance <em>performance</em>, <em>portability</em>, and <em>battery life</em> — and always check display quality if you design or game.
+    </div>
+  </main>
+
+
+
+        <!-- Footer -->
+       <footer class="text-center py-4 border-top mt-auto">
+  <small>© 2025 TechVerse — All rights reserved.</small>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

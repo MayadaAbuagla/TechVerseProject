@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Resources — TechVerse</title>
+         <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+<!-- Page-specific CSS (only for news index page) want the same style  -->
+<link rel="stylesheet" href="../css/news.css">
+ <!-- Theme color -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#41688d">
+</head>
+<body class="theme-dark d-flex flex-column min-vh-100">
+    <!-- header / navbar (same as other pages) -->
+ <!-- NAVBAR -->
+  <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+        <!-- HERO -->
+  <section class="hero-section text-center py-3 mt-5">
+    <div class="container">
+      <h1 class="hero-title">TechVerse <span class="accent">Resources</span></h1>
+      <p class="hero-sub mx-auto">Quick reference for HTML, CSS, and Java.</p>
+      <div class="mt-3 mb-3">
+        <a href="../tutorials/index.html" class="btn btn-primary me-2">Tutorials</a>
+        <a href="../reviews/index.html"class="btn btn-outline-light">See product reviews</a>
+      </div>
+    </div>
+  </section>
+  <!-- MAIN  Content -->
+  <main class=" flex-grow-1 container py-5   d-flex flex-column ">
+  <div class="row justify-content-center g-2">
+   
+
+  <!-- First row -->
+  <div class="row justify-content-center g-4 " >
+    <!-- First card -->
+    <div class="col-12 col-md-6 col-lg-5">
+      <article class="card cheats-card h-100 text-center">
+         <div class="card-body d-flex flex-column">
+      <h5 id="cheat-html" class="card-title">HTML</h5>
+      <p class="card-text small mb-3">
+        • Basic structure: <code>&lt;!DOCTYPE&gt;</code> ...<br>
+        • Headings: <code>&lt;h1&gt;–&lt;h6&gt;</code><br>
+        • Links & images: <code>&lt;a href&gt;</code>, <code>&lt;img alt&gt;</code>
+      </p>
+      <div class="mt-auto d-flex  justify-content-center gap-2">
+       
+        <a href="../resources/cheatsheet-html.html" class="btn btn-primary btn-sm">Open</a>
+      </div>
+    </div>
+      </article>
+    </div>
+
+    <!-- Second card -->
+    <div class="col-12 col-md-6 col-lg-5">
+      <article class="card cheats-card h-100 text-center">
+      <div class="card-body d-flex flex-column ">
+          <h5 id="cheat-css" class="card-title">CSS</h5>
+          <p class="card-text small mb-3">
+            • Box model: <code>margin • border • padding • content</code><br>
+            • Selectors: <code>.class</code>, <code>#id</code>, <code>element</code><br>
+            • Layout: <code>flex</code>, <code>grid</code>, <code>float</code>
+          </p>
+          <div class="mt-auto d-flex  justify-content-center gap-2 ">
+           
+            <a href="../resources/cheatsheet-css.html" class="btn btn-primary btn-sm" aria-label="Open CSS cheatsheet">Open</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <!-- Second row (one centered card) -->
+  <div class="row justify-content-center g-4 mt-2">
+    <!-- Third card -->
+    <div class="col-12 col-md-6 col-lg-5">
+      <article class="card cheats-card h-100 text-center ">
+         <div class="card-body d-flex flex-column">
+          <h5 id="cheat-js" class="card-title">JavaScript</h5>
+          <p class="card-text small mb-3 ">
+            • DOM: <code>document.querySelector()</code><br>
+            • Variables: <code>let, const</code><br>
+            • Functions & events: <code>addEventListener</code>
+          </p>
+          <div class="mt-auto d-flex  justify-content-center gap-2">
+           
+            <a href="../resources/cheatsheet-Js.html" class="btn btn-primary btn-sm " aria-label="Open JavaScript cheatsheet">Open</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</div>
+  </main>
+</section>
+
+
+
+
+            
+
+        <!-- Footer -->
+       <footer class="text-center py-4 border-top mt-3">
+  <small>© 2025 TechVerse — All rights reserved.</small>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TechVerse Reviews</title>
+         <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+<link rel="stylesheet" href="../css/news.css">
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+
+
+</head>
+<body class="theme-dark d-flex flex-column min-vh-100">
+    <!-- header / navbar (same as other pages) -->
+   <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+ 
+       <!-- HERO -->
+  <section class="hero-section text-center py-5 mt-5">
+    <div class="container">
+      <h1 class="hero-title">TechVerse <span class="accent">Reviews</span></h1>
+      <p class="hero-sub mx-auto">Explore the latest in laptops, smartphones, and software.  
+        Reviews, updates, and guides for every kind of tech lover.</p>
+     
+    </div>
+  </section>
+  <!-- MAIN CONTENT -->
+  <main class="flex-grow-1  container py-6  mt-5">
+    <div class="row g-4 justify-content-center text-center">
+      <div class="col-lg-15">
+        <div class="row g-3 mb-3 justify-content-center text-center">
+
+          <!-- Laptop Card -->
+          <div class="col-md-4">
+            <div class="glass p-3 h-100 text-center">
+              <img src="../imeges/labtops.avif" alt="Laptops" class="mb-2 rounded">
+              <h6>Laptops</h6>
+              <p class="text-muted small">Performance, portability, and design — compare the latest models and releases.</p>
+              <a href="../reviews/laptop.html" class="accent-underline">Explore Laptops →</a>
+            </div>
+          </div>
+
+          <!-- Smartphones Card -->
+          <div class="col-md-4">
+            <div class="glass p-3 h-100 text-center">
+              <img src="../imeges/smartphones.avif" alt="Smartphones" class="mb-2 rounded">
+              <h6>Smartphones</h6>
+              <p class="text-muted small">Camera power, speed, and features — see what’s trending in mobile tech.</p>
+              <a href="../reviews/smartphones.html" class="accent-underline">Explore Smartphones →</a>
+            </div>
+          </div>
+
+          <!-- Software Card -->
+          <div class="col-md-4">
+            <div class="glass p-3 h-100 text-center">
+              <img src="../imeges/softwares.avif" alt="Software" class="mb-2 rounded">
+              <h6>Software</h6>
+              <p class="text-muted small">The newest apps, productivity tools, and updates across major platforms.</p>
+              <a href="../reviews/software.html" class="accent-underline">Explore Software →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+
+        <!-- Footer -->
+       <footer class="text-center py-4 border-top mt-auto">
+  <small>© 2025 TechVerse — All rights reserved.</small>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

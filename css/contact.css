@@ -1,0 +1,56 @@
+
+/* Contact form / page styles */
+.contact-form .form-label {
+  color: var(--white) !important;
+  font-weight: 600;
+}
+
+.contact-form .form-control,
+.contact-form .form-select,
+.contact-form textarea {
+  background: rgba(255,255,255,0.03); /* subtle dark input */
+  border: 1px solid rgba(255,255,255,0.06);
+  color: var(--white);
+  border-radius: 8px;
+  padding: .6rem .8rem;
+}
+
+.contact-form .form-control::placeholder {
+  color: rgba(255,255,255,0.45);
+}
+
+.contact-form .form-text {
+  color: black !important ;
+}
+
+.contact-form .form-check-label {
+  color: var(--muted) !important;
+}
+
+/* Make the submit button slightly wider on large screens */
+.contact-form button[type="submit"] {
+  padding: .6rem 1.25rem;
+  border-radius: 10px;
+}
+
+/* Focus styles for accessibility */
+.contact-form .form-control:focus,
+.contact-form .form-select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(31,180,106,0.10);
+  border-color: var(--accent);
+}
+
+/* Small responsive tweak: stack the contact details under the button on narrow screens */
+@media (max-width: 576px) {
+  .contact-form .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: .75rem;
+    align-items: stretch;
+  }
+
+  .contact-form .text-end {
+    text-align: left !important;
+  }
+}

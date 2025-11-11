@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Basics — TechVerse</title>
+        <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+<!-- Page-specific CSS (only for totorial index page) -->
+<link rel="stylesheet" href="../css/tutorials.css">
+ <!-- Theme color -->
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#41688d">
+</head>
+<body class="theme-dark">
+    <!-- header / navbar (same as other pages) -->
+ <!-- NAVBAR -->
+  <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+
+<section class="mt-5 glass p-4">
+  <h3 class="mb-3">3. What You'll Learn</h3>
+  <ul class="text-secondary">
+    <li>Understand the purpose of the <code>&lt;!DOCTYPE&gt;</code> declaration.</li>
+    <li>Learn the structure of a basic HTML document.</li>
+    <li>Discover how semantic tags improve accessibility and SEO.</li>
+    <li>Differentiate between block-level and inline elements.</li>
+  </ul>
+</section>
+<!-- Tutorial Content -->
+  <main class="container my-5">
+    <h1 class="fw-bold mb-4">HTML — Structure & Semantics</h1>
+    <p class="text-secondary mb-4">HTML forms the foundation of every webpage. It gives meaning to content using tags that tell browsers how to display text, images, and layout.</p>
+
+    <!-- Section 1 -->
+    <section class="mt-4">
+      <h3>1. The HTML Skeleton</h3>
+      <p class="text-secondary">Every page starts with this structure — it tells the browser the language and defines where content goes.</p>
+
+<pre class="bg-dark text-white p-3 rounded"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="mt-4">
+      <h3>2. Semantic Tags</h3>
+      <p class="text-secondary">Semantic tags describe their purpose clearly — making your code more readable and accessible. For example:</p>
+
+<pre class="bg-dark text-white p-3 rounded"><code>&lt;header&gt;Page Header&lt;/header&gt;
+&lt;main&gt;Main Content&lt;/main&gt;
+&lt;footer&gt;Footer Information&lt;/footer&gt;
+</code></pre>
+
+      <p class="text-secondary">Using these instead of generic <code>&lt;div&gt;</code> elements helps screen readers and search engines understand your page structure better.</p>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="mt-4">
+      <h3>3. Block vs Inline Elements</h3>
+      <p class="text-secondary">Block elements (like <code>&lt;p&gt;</code>, <code>&lt;div&gt;</code>, and <code>&lt;section&gt;</code>) take the full width of their parent. Inline elements (like <code>&lt;span&gt;</code> or <code>&lt;a&gt;</code>) fit within a line of text.</p>
+
+<pre class="bg-dark text-white p-3 rounded"><code>&lt;p&gt;This is a block element.&lt;/p&gt;
+&lt;span&gt;This is inline text&lt;/span&gt;
+&lt;a href="#"&gt;Inline link&lt;/a&gt;
+</code></pre>
+
+      <div class="alert alert-success small mt-3">
+        <strong>Tip:</strong> Use block elements to organize layout and inline elements for styling or links inside text.
+      </div>
+    </section>
+  </main>
+
+
+     <!-- Footer -->
+       <footer class="text-center py-4 border-top">
+  <small>© 2025 TechVerse — Learn by doing.</small>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

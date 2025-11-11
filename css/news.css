@@ -1,0 +1,64 @@
+
+/*  PAGE STRUCTURE FIX And improvements */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: inherit;
+}
+
+
+    main {
+  display: block;          /* remove flex behavior */
+  padding: 2rem 1rem;      /* keep nice spacing */
+  width: 100%;
+  overflow-x: hidden;      /* prevent sideways scroll */
+  flex: 1 0 aut0 /* makes main expand to fill the space above the footer */
+
+}
+
+ 
+.text-secondary {
+  color: #77ad8b !important;
+}
+
+ p.text-muted {
+  color: #e0dfdf !important;}
+  figcaption.text-muted {
+    color: #bab2b2 !important;
+  }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 1.5rem;
+      backdrop-filter: blur(8px);
+      transition: transform 0.2s ease;
+    }
+
+    .glass:hover {
+      transform: translateY(-5px);
+    }
+
+.glass img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 140px;
+  object-fit: contain !important;
+  object-position: center;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 12px;
+}
+
+@media (max-width: 768px) {
+  .glass img {
+    max-height: 140px;
+  }
+}
+

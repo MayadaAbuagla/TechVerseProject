@@ -1,0 +1,340 @@
+/* css/style.css */
+
+/* 1) Color variables: to change the theme quickly */
+:root{
+  --bg-900: #41688d;        
+  --panel: rgba(255, 255, 255, 0.822); 
+  --glass-border: rgba(255,255,255,0.06);
+  --muted: #fff6f6 !important;       
+  --accent: #1fb46a;         
+  --accent-2: #3bd1a4;      
+  --primary: #81c4b9;        /* bluish primary for CTA */
+  --white: #ffffff;
+  --radius: 14px;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+.theme-dark {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(105,117,255,0.06), transparent 15%),
+              linear-gradient(180deg, var(--bg-900) 0%, #0f2a45 100%); /* match footer color */
+}
+
+/* 2) Base page background and text */
+.theme-dark{
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(105,117,255,0.06), transparent 15%),
+              linear-gradient(180deg, var(--bg-900) 0%, #1c2c3f 100%);
+  color: var(--white) !important; /* force bright white text */
+  min-height: 100vh;
+}
+
+/* 3) NAV styling */
+/* === 3) Navbar Styling (works for both desktop and mobile) === */
+
+/* Logo + Brand */
+.navbar-brand .brand {
+  font-weight: 700;
+  color: var(--white);
+  font-size: 1.1rem;
+}
+
+.navbar-brand .accent {
+  color: var(--accent);
+}
+
+/* Base link style */
+.navbar-nav .nav-link {
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;           /* same size across all pages */
+  transition: color 0.2s ease-in-out; /* smooth color change */
+  padding: 0.25rem 0.5rem;
+}
+
+/* Hover, focus, tap (green on all devices) */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus,
+.navbar-nav .nav-link:active {
+  color: var(--accent) !important;
+}
+
+/* Optional: ensure toggle icon stays bright */
+.navbar-toggler {
+  border-color: rgba(255,255,255,0.2);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1) brightness(1.5);
+}
+
+.logo-link .brand{
+  font-weight:700;
+  color: var(--white);
+  font-size: 1.1rem;
+  
+}
+.logo-link {
+  text-decoration: none; /* removes underline from entire link */
+  color: inherit;        /* prevents default blue color */
+}
+
+.logo-link .accent{
+  color: var(--accent);
+}
+
+
+.site-nav .nav-link{
+  color: rgba(255,255,255,0.85);
+  text-decoration:none;
+  padding: 0.25rem 0.5rem;
+  font-weight:500;
+  
+}
+.site-nav .nav-link:hover{
+  color: var(--accent);
+}
+
+/* 4) HERO styles */
+.hero-section{
+  position: relative;
+  z-index: 1;
+}
+
+/* Big title style: large, line-height comfy */
+.hero-title{
+  color: var(--white);
+  font-weight:700;
+  line-height:1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+/* muted subtitle */
+.hero-sub{
+  color: var(--muted) !important ;
+  max-width: 60ch;
+}
+
+/* CTA buttons */
+.btn-primary{
+  background: linear-gradient(90deg, var(--primary), #5a7fe0);
+  border: none;
+  padding: 0.75rem 1.25rem;
+  box-shadow: 0 6px 20px rgba(111,139,220,0.12);
+}
+.btn-outline-light{
+  border-color: rgba(255,255,255,0.12);
+  color: rgba(255,255,255,0.9);
+}
+
+/* 5) Glass panels for feature cards */
+.glass {
+  background: rgba(255, 255, 255, 0.05); /* slightly stronger glass tone */
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(31, 180, 106, 0.3); /* glow in your accent color */
+}
+.glass.tutorials:hover { box-shadow: 0 8px 30px rgba(129, 196, 185, 0.4); }
+.glass.reviews:hover { box-shadow: 0 8px 30px rgba(255, 230, 100, 0.4); }
+.glass.news:hover { box-shadow: 0 8px 30px rgba(173, 138, 255, 0.4); }
+.glass.resources:hover { box-shadow: 0 8px 30px rgba(59, 209, 164, 0.4); }
+
+/* 6) Hero right image styling: soft glow and subtle border with green edge */
+.hero-image-wrap{
+  position: relative;
+  display: inline-block;
+  padding: 8px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  box-shadow: 0 10px 40px rgba(6,12,30,0.6);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* green edge effectt */
+.hero-image-wrap::after{
+  content: "";
+  position:absolute;
+  right: -30px;
+  top: -30px;
+  width: 140px;
+  height: 140px;
+  background: conic-gradient(from 120deg, var(--accent), var(--accent-2));
+  opacity: 0.08;
+  filter: blur(28px);
+  transform: rotate(20deg);
+  pointer-events:none;
+}
+
+/* image rounded inside the wrap */
+.hero-image{
+  max-width: 100%;
+  height: auto;
+  display:block;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 10px 40px rgba(6,12,30,0.45);
+}
+
+/* 7) small responsive tweaks */
+@media (max-width: 991px){
+  .hero-title{ font-size: 2rem; }
+  .site-nav .nav{ flex-wrap:wrap; gap: .5rem; }
+  .why-choose .glass{margin-bottom: 1rem;}
+}
+
+/* 8) utility: small accent underline for links (optional) */
+a.accent-underline{
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+a.accent-underline:hover{
+  border-bottom-color: rgba(255,255,255,0.06);
+}
+
+.glass img {
+width: 100%; /* makes image fill card width */
+height: 180px; /* all images same height */
+object-fit: cover; /* crops without stretching */
+border-radius: 10px; /* smooth corners */
+object-position: center; 
+
+}
+/* 9) WHY CHOOSE TECHVERSE SECTION */
+.why-choose {
+  text-align: center;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+/* Style for the section title */
+.why-choose h2 {
+  color: var(--white);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 2rem;
+}
+
+/* Glass card style inside the Why Choose section */
+.why-choose .glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 14px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+/* Hover effect — make it pop when mouse moves over */
+.why-choose .glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 35px rgba(31, 180, 106, 0.3);
+}
+
+/* Icon styling (the <i> tags) */
+.why-choose i {
+  font-size: 2.2rem;
+  color: var(--accent);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Make icon glow on hover */
+.why-choose .glass:hover i {
+  color: var(--accent-2);
+  transform: scale(1.2);
+}
+
+/* Title inside the glass cards */
+.why-choose h6 {
+  color: var(--white);
+  font-weight: 600;
+  margin-top: 1rem;
+  letter-spacing: 0.5px;
+}
+
+/* Paragraph text */
+.why-choose p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  line-height: 1.5;
+}
+/* 10) community-Get in touch Part */
+.community {
+  color: var(--white);
+}
+
+.community h2 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.community p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 0 auto;
+  max-width: 600px;
+  text-align: center;
+}
+
+.community a.btn {
+  box-shadow: 0 4px 20px rgba(129, 196, 185, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.community a.btn:hover {
+  transform: scale(1.05);
+}
+/* 11) cheatsheet card styling */
+
+/* For smaller screens: extra safety */
+@media (max-width: 991px) {
+  section:last-of-type,
+  .container:last-of-type,
+  .row:last-of-type {
+    margin-bottom: 3 !important;
+    padding-bottom: 0 !important;
+  }
+}
+/* 12) Footer styling */
+footer {
+  color: var(--muted) !important; 
+  border-top: 1px solid rgba(255,255,255,0.1);
+  background-color:  #0f2a45 !important;/* semi-dark overlay */
+  padding-top: 1rem 0;/* seperating footer from rest of bage */
+  margin-top: 0 !important;
+}
+/* FOOTER SEAMLESS FIX */
+section:last-of-type,
+.container:last-of-type,
+.row:last-of-type {
+  margin-bottom: 3 !important;
+  padding-bottom: 0 !important;
+}
+
+footer small {
+  color: var(--muted) !important; /* make sure <small> inherits the visible color */
+}
+
+footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--accent-2);
+}
+
+

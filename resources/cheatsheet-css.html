@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CSS Cheatsheet — TechVerse Resources</title>
+         <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <!-- my custom CSS -->
+    <!-- Common CSS (same on every page) -->
+<link rel="stylesheet" href="../css/style.css">
+<!-- Page-specific CSS (only for news index page) want the same style  -->
+<link rel="stylesheet" href="../css/news.css">
+ 
+</head>
+<body class="theme-dark">
+    <!-- header / navbar (same as other pages) -->
+  <header>
+    <!-- Bootstrap Navbar with collapsible menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+      <!-- Inline SVG logo (pasteable, scalable) -->
+      <a class="d-flex align-items-center logo-link" href="../index.html" aria-label="TechVerse home">
+        <!-- SVG logo is below -->
+        <svg class="logo" width="46" height="46" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+          <!-- circle + circuit + arrow with green edge accent -->
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1">
+              <stop offset="0%" stop-color="#0ea55f"/>
+              <stop offset="100%" stop-color="#3bd1a4"/>
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#0f2a45" stroke-width="4"/>
+          <path d="M20 38v-8l6 6 6-10" fill="none" stroke="#0f2a45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M38 18 L46 10" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <span class="ms-2 brand">Tech<span class="accent">Verse</span></span>
+      </a>
+       <!-- Hamburger button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTechVerse" aria-controls="navbarTechVerse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<!-- Collapsible menu -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarTechVerse">  
+      <ul class="navbar-nav gap-3 mb-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="../tutorials/index.html">Tutorials</a></li>
+        <li class="nav-item"><a class="nav-link" href="../reviews/index.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="../news/index.html">News</a></li>
+        <li class="nav-item"><a class="nav-link" href="../resources/index.html">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+        <li class="nav-item"><a class="btn btn-outline-light btn-sm" href="../contact.html">Contact</a></li>
+      </ul>
+    </div>
+    </div>
+    </nav>
+  </header>
+        <!-- HERO -->
+  <section class="hero-section text-center py-5">
+    <div class="container">
+      <h1 class="hero-title">CSS <span class="accent">Cheatsheet</span></h1>
+      <p class="hero-sub mx-auto">Quick notes for styling web pages using colors, spacing, and layouts.</p>
+      <div class="mt-3 mb-3">
+        <a href="../resources/cheatsheet-html.html" class="btn btn-primary me-2">HTML Chetatsheet</a>
+        <a href="../resources/cheatsheet-Js.html"class="btn btn-outline-light">JavaScript Cheatsheet</a>
+      </div>
+    </div>
+  </section>
+  <!-- MAIN  Content -->
+
+  <main class="container py-6">
+    <div class="row justify-content-center g-4">
+      <div class="col-12 col-md-10 col-lg-8">
+        <article class="card cheats-card p-4">
+          <h2 class="h4 mb-3 text-center">CSS Basics</h2>
+          <p class="text-center mb-4">
+            CSS (Cascading Style Sheets) controls how your HTML looks — its colors, layout, fonts, and spacing.
+          </p>
+
+          <!-- Selectors -->
+          <h5 class="accent mb-2">1/ Selectors</h5>
+          <p class="small mb-2">Selectors choose which elements to style.</p>
+          <pre class="bg-dark text-light p-3 rounded small mb-3">
+p { color: blue; }
+#title { font-size: 24px; }
+.highlight { background-color: yellow; }
+          </pre>
+
+          <!-- Colors & Text -->
+          <h5 class="accent mb-2">2/ Colors and Text</h5>
+          <p class="small mb-2">You can set colors, font size, and font style for text:</p>
+          <pre class="bg-dark text-light p-3 rounded small mb-3">
+body {
+  color: white;
+  background-color: #1c2c3f;
+  font-family: 'Poppins', sans-serif;
+}
+h1 {
+  color: #3bd1a4;
+  text-transform: uppercase;
+}
+          </pre>
+
+          <!-- Box Model -->
+          <h5 class="accent mb-2">3/ The Box Model</h5>
+          <p class="small mb-2">Every element has <strong>margin</strong>, <strong>border</strong>, <strong>padding</strong>, and <strong>content</strong>.</p>
+          <pre class="bg-dark text-light p-3 rounded small mb-3">
+div {
+  margin: 10px;
+  border: 2px solid #3bd1a4;
+  padding: 15px;
+}
+          </pre>
+
+          <!-- Flexbox -->
+          <h5 class="accent mb-2">4/ Flexbox Layout</h5>
+          <p class="small mb-2">Flexbox helps align and distribute space easily.</p>
+          <pre class="bg-dark text-light p-3 rounded small mb-3">
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+          </pre>
+
+          <!-- Grid -->
+          <h5 class="accent mb-2">5/ CSS Grid</h5>
+          <p class="small mb-2">CSS Grid is perfect for two-dimensional layouts.</p>
+          <pre class="bg-dark text-light p-3 rounded small mb-3">
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+          </pre>
+
+          <!-- Tip -->
+          <div class="alert alert-success small text-start">
+            <strong>Tip:</strong> Always test your CSS on different screen sizes.  
+            Combine Flexbox and Grid for modern, responsive layouts!
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+        <!-- Footer -->
+       <footer class="text-center py-4 border-top mt-5">
+  <small>© 2025 TechVerse — All rights reserved.</small>
+</footer>
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
